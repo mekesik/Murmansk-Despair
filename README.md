@@ -27,4 +27,4 @@
 
 ---
 
-[Alg0rithmX](https://t.me/Alg0rithmX) · Murmansk Despair
+· [Alg0rithmX](https://t.me/Alg0rithmX) · Murmansk Despair
