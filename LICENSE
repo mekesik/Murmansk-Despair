@@ -1,10 +1,15 @@
 Copyright (c) 2026 Alg0rithmX. All Rights Reserved.
 
-PROPRIETARY LICENSE — NO PERMISSION GRANTED
+PROPRIETARY LICENSE — ALL RIGHTS RESERVED
 
-Permission is NOT granted to any person or entity obtaining a copy of this software, website code, visual assets, and associated documentation files (the "Materials") to copy, modify, merge, publish, distribute, sublicense, sell, or use the Materials in whole or in part for any commercial or non-commercial purpose without the explicit prior written consent of the copyright holder (Alg0rithmX).
+1. Permitted Use (Game, Website & Streaming):
+Permission is hereby granted to any individual to:
+- Download, install, and run the game ("Murmansk Despair") strictly for personal, non-commercial gameplay purposes.
+- Stream gameplay, record, publish, and monetize videos (such as Let's Plays, reviews, and live broadcasts) of the game on platforms like YouTube, Twitch, VK Video, and similar services.
+- View the source code within this public GitHub repository and access the hosted website via a web browser for personal viewing.
 
-Viewing the source code within this public GitHub repository and accessing the hosted website via a web browser for personal, non-commercial viewing is permitted. Any other use constitutes a violation of copyright law.
+2. Prohibited Use:
+Permission is NOT granted to any person or entity obtaining a copy of the game builds, software, website code, 3D models, textures, audio, visual assets, and associated documentation files (collectively, the "Materials") to copy, modify, reverse engineer, decompile, merge, publish, distribute, sublicense, sell, or use the Materials in whole or in part for any other commercial or non-commercial purpose without the explicit prior written consent of the copyright holder (Alg0rithmX).
 
 THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
 
@@ -14,6 +19,13 @@ THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMP
 
 ПРОПРИЕТАРНАЯ ЛИЦЕНЗИЯ
 
-Любому лицу, получившему доступ к данному программному обеспечению, коду сайта, изображениям и сопутствующим файлам («Материалы»), ЗАПРЕЩАЕТСЯ копировать, изменять, объединять, публиковать, распространять, сублицензировать, продавать или использовать Материалы полностью или частично в любых коммерческих или некоммерческих целях без предварительного письменного разрешения правообладателя (Alg0rithmX).
+1. Разрешённое использование (Игра, сайт и стриминг):
+Любому физическому лицу разрешается:
+- Скачивать, устанавливать и запускать игру («Murmansk Despair») исключительно для личного некоммерческого игрового использования.
+- Проводить прямые трансляции (стримы), записывать, публиковать и монетизировать видеоматериалы по игре (летсплеи, обзоры, нарезки) на платформах YouTube, Twitch, VK Видео и аналогичных сервисах.
+- Просматривать код в данном публичном репозитории GitHub и посещать сайт через браузер для личного ознакомления.
 
-Разрешается исключительно просмотр кода в данном публичном репозитории GitHub и посещение сайта через браузер для личного ознакомления. Любое иное использование является нарушением авторских прав.
+2. Запрещённое использование:
+Любому лицу или организации, получившим доступ к сборкам игры, программному обеспечению, коду сайта, 3D-моделям, текстурам, аудиофайлам, изображениям и сопутствующим файлам (совместно — «Материалы»), ЗАПРЕЩАЕТСЯ копировать, изменять, декомпилировать, проводить обратную разработку (реверс-инжиниринг), объединять, публиковать, распространять, сублицензировать, продавать или использовать Материалы полностью или частично в любых иных коммерческих или некоммерческих целях без предварительного письменного разрешения правообладателя (Alg0rithmX).
+
+МАТЕРИАЛЫ ПРЕДОСТАВЛЯЮТСЯ «КАК ЕСТЬ», БЕЗ КАКИХ-ЛИБО ГАРАНТИЙ, ЯВНЫХ ИЛИ ПОДРАЗУМЕВАЕМЫХ.
