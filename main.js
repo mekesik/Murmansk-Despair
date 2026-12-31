@@ -1,15 +1,28 @@
 'use strict';
 const $=s=>document.querySelector(s);
 const locations=[
-  ['arctic','Пять Углов'],['lake','Озеро Среднее'],['lights','«Меридиан»'],['railNight','Вокзал'],['ice','Ледокол «Ленин»'],
-  ['waveNight','«Волна»'],['violet','Дворы'],['woods','Зимняя тропа'],['postcard','Площадь с высоты']
+  ['marx','Карла Маркса','Перекрёсток у Дома Севморпути под северным сиянием'],
+  ['square','Пять Углов','Праздничная ёлка и гирлянды у гостиницы «Арктика»'],
+  ['pier','Озеро Среднее','Луна над заснеженной набережной Среднего озера'],
+  ['harbour','Ледокол «Ленин»','Ледокол и буксир на причале Кольского залива'],
+  ['station','Вокзал','Машина подъезжает к освещённому вокзалу'],
+  ['hall','Ленина, 75','Колонны жёлтого здания на проспекте Ленина'],
+  ['lenin','Проспект Ленина','Машина на заснеженном проспекте под проводами'],
+  ['woods','Зимняя тропа','Следы в снегу среди елей и берёз'],
+  ['buses','Улица Радищева','Автобусы на разворотной площадке'],
+  ['meridian','«Меридиан»','Фонари и свет в окнах гостиницы «Меридиан»'],
+  ['panel','Ленина, 90','Панно и якорь на углу здания'],
+  ['street','Янтарные фонари','Снег в свете фонарей над вечерней улицей']
 ];
 let view=0, frame=0, current=$('.landscape img');
-function asset(index){return 'assets/'+locations[index][0]+'.jpg'}
+function asset(index,thumb=false){
+  const key=locations[index][0];
+  return 'assets/alpha/'+(thumb?'thumb/':'')+key+(key==='marx'&&!thumb?'.jpg':'.webp');
+}
 function slide(move){
   const n=view=(view+move+5)%5;
   const next=new Image();
-  next.alt=locations[n][1];
+  next.alt=locations[n][2];
   next.onload=()=>{
     if(n!==view)return;
     const old=current;
@@ -18,24 +31,24 @@ function slide(move){
     $('.landscape').append(next);
     requestAnimationFrame(()=>requestAnimationFrame(()=>next.style.opacity=1));
     setTimeout(()=>old.remove(),800);
-    $('#place').textContent=next.alt;
+    $('#place').textContent=locations[n][1];
     $('#number').textContent='0'+(n+1);
     $('.track i').style.width=(n+1)*20+'%';
   };
   next.src=asset(n);
 }
-const box=$('dialog'),order=[1,3,5,0,2,4,6,7,8];
+const box=$('dialog'),order=[0,4,5,1,7,9,8,2,6,10,11,3];
 function large(n){
   frame=(n+locations.length)%locations.length;
   const name=locations[order[frame]][1];
   $('dialog img').src=asset(order[frame]);
-  $('dialog img').alt=name;
+  $('dialog img').alt=locations[order[frame]][2];
   $('dialog span').textContent=name+'  ·  '+(frame+1)+' / '+locations.length;
   if(!box.open)box.showModal();
 }
 for(const [position,index] of order.entries()){
   const btn=document.createElement('button');
-  btn.innerHTML='<img loading="lazy" alt="" src="'+asset(index)+'"><span>'+locations[index][1]+'<svg><use href="#arrow"/></svg></span>';
+  btn.innerHTML='<img loading="lazy" decoding="async" width="720" height="405" alt="" src="'+asset(index,true)+'"><span>'+locations[index][1]+'<svg><use href="#arrow"/></svg></span>';
   btn.onclick=()=>large(position);
   $('.grid').appendChild(btn);
 }

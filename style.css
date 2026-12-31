@@ -75,11 +75,12 @@ figcaption{margin-top:17px;color:#a6bbc9}
 .sectionhead span{color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:34px 18px}
 .grid button{display:block;text-align:left;background:#0e1a20;position:relative;overflow:hidden}
-.grid img{display:block;width:100%;aspect-ratio:1.54;object-fit:cover;transition:transform .75s}
+.grid img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;transition:transform .75s}
 .grid button:hover img{transform:scale(1.06)}
 .grid span{position:absolute;inset:auto 0 0;padding:18% 6% 6%;background:linear-gradient(transparent,#030810df);font-size:clamp(15px,1.4vw,25px);display:flex;justify-content:space-between}
-.grid svg{transform:rotate(-45deg)}
-#news{position:relative;text-align:center;padding:11vw 5vw;background:linear-gradient(#081014eb,#0c131aa3,#081014),url(assets/postcard.jpg) center/cover}
+.grid svg{transform:rotate(-45deg);flex-shrink:0}
+.grid button:focus-visible{outline-offset:3px}
+#news{position:relative;text-align:center;padding:11vw 5vw;background:linear-gradient(#081014eb,#0c131aa3,#081014),url(assets/alpha/panorama.webp) center/cover}
 #news p{justify-content:center}
 #news .action{margin-inline:auto}
 footer{padding:42px var(--space);border-top:1px solid var(--edge);justify-content:space-between;gap:24px;font-size:14px}
@@ -89,7 +90,7 @@ footer p a{text-decoration:underline}
 dialog{background:transparent;color:inherit;width:min(94vw,150svh);padding:0;border:none;overflow:visible}
 dialog::backdrop{background:#050a0efa}
 body:has(dialog[open]){overflow:hidden}
-dialog img{max-height:76svh;width:100%;object-fit:contain}
+dialog img{aspect-ratio:16/9;max-height:76svh;width:100%;object-fit:contain}
 dialog div{justify-content:space-between;gap:15px;margin-top:16px;text-align:center}
 .close{position:absolute;right:12px;top:12px;background:#050914ac;font-size:27px}
 @media(max-width:820px){
