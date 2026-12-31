@@ -29,4 +29,4 @@ Unity и Unity Hub для запуска не нужны. В игре нажми
 
 ---
 
-· [Alg0rithmX](https://t.me/Alg0rithmX) · Murmansk Despair
+· [Alg0rithmX](https://t.me/Alg0rithmX) · Murmansk Despair ·
