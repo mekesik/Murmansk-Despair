@@ -6,15 +6,17 @@
 
 **Вышла Murmansk Despair 1.0 alpha для Windows x64.**
 
-[**Скачать игру для Windows x64 · ZIP, 74,5 МБ**](https://github.com/mekesik/Murmansk-Despair/releases/download/v1.0-alpha/Murmansk-Despair-1.0-alpha-Windows-x64.zip) · [Описание релиза](https://github.com/mekesik/Murmansk-Despair/releases/tag/v1.0-alpha)
+[**Скачать игру для Windows x64 · ZIP, 74,5 МБ**](https://github.com/mekesik/Murmansk-Despair/releases/download/v1.0-alpha.2/Murmansk-Despair-1.0-alpha-Windows-x64.zip) · [Описание релиза](https://github.com/mekesik/Murmansk-Despair/releases/tag/v1.0-alpha.2)
 
 ## Как запустить
 
-1. Скачайте ZIP по ссылке выше или выберите **Murmansk-Despair-1.0-alpha-Windows-x64.zip** в [GitHub Releases](https://github.com/mekesik/Murmansk-Despair/releases/tag/v1.0-alpha).
+1. Скачайте ZIP по ссылке выше или выберите **Murmansk-Despair-1.0-alpha-Windows-x64.zip** в [GitHub Releases](https://github.com/mekesik/Murmansk-Despair/releases/tag/v1.0-alpha.2).
 2. Распакуйте архив целиком в отдельную папку.
 3. Запустите `Murmansk Despair.exe`. Оставьте рядом папки с данными и библиотеки.
 
 Unity и Unity Hub для запуска не нужны. В игре нажмите **M**, чтобы открыть карту, или **F1**, чтобы посмотреть управление.
+
+[Посмотреть 12 кадров из игры](https://mekesik.github.io/Murmansk-Despair/#gallery)
 
 ## Что использовалось
 
