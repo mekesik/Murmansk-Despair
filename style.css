@@ -40,6 +40,13 @@ h1,h2{font-family:Oswald,Impact,sans-serif;font-weight:700;letter-spacing:-.037e
 h1{font-size:clamp(78px,min(10vw,15.2svh),210px);line-height:1;margin:2.5svh 0 3.7svh -.04em;color:#f5f2e8}
 .subtitle,.intro p:not(.micro),#news p:not(.micro){color:#d1dce0;line-height:1.62;font-size:clamp(16px,1.26vw,22px)}
 .action{background:#ffb36b;color:#141818;width:fit-content;padding:0 27px;height:54px;font-size:15px;gap:12px;border-radius:4px;font-weight:600;margin-top:3.65svh}
+.release{display:flex;align-items:center;gap:14px 26px;flex-wrap:wrap;margin-top:3.65svh}
+.release .action{margin:0}
+.more{font-size:14px;font-weight:500;display:inline-flex;gap:7px;align-items:center}
+.more span{color:var(--orange);font-size:18px}
+.lead .platform,#news .platform{font-size:13px;color:#c1d0d6;line-height:1.55;margin:13px 0 0}
+.platform a{white-space:nowrap;text-decoration:underline;text-underline-offset:4px}
+#news strong{font-weight:600;color:var(--ink);white-space:nowrap}
 .action svg{width:19px;height:19px}
 .action:hover{background:#ffd098;color:#121416}
 .strip{justify-content:space-between;padding:1vh 0 5svh}
@@ -91,6 +98,10 @@ figure img{aspect-ratio:1.42}.grid{grid-template-columns:1fr 1fr;gap:14px}.secti
 footer{flex-wrap:wrap}footer p{order:3;flex:0 0 100%}
 }
 @media(max-width:600px){
+.release{margin-top:24px}.release .more{display:none}
+.release .action{justify-content:center;max-width:100%;padding:0 20px}
+.lead .platform,#news .platform{font-size:12px}
+
 header{gap:16px;height:73px}.brand img{width:39px}.net{gap:19px}#wind{padding-right:17px;font-size:12px;gap:9px}
 .landscape img{object-position:66% top;height:76%;mask-image:linear-gradient(#000 65%,transparent)}
 .landscape{background:#09151e}.landscape:after{background:linear-gradient(#041016aa,transparent 22%,#09111b73 49%,#061019d9 82%,#070f16)}
@@ -102,5 +113,6 @@ h1{font-size:16.5vw;margin:17px 0 22px}.wide{display:none}
 .grid{grid-template-columns:1fr}.sectionhead{margin-bottom:25px}#news{padding:100px var(--space)}
 footer{gap:18px;font-size:12px}.strip{padding-bottom:4svh}
 }
+@media(max-width:370px){#news .platform{font-size:11px}}
 @media(max-height:620px) and (min-width:601px){header{height:60px}.lead{padding:28px 0}h1{font-size:12svh}.action{height:43px}.strip{padding-bottom:20px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::after{transition:none!important;animation:none!important}}
